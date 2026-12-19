@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas-light: #F5F4F0;
+  --color-surface-light: #FFFFFF;
+  --color-surface-muted-light: #ECEAE3;
+  --color-border-light: #DDD9CE;
+  --color-ink-light: #111618;
+  --color-muted-light: #4D575C;
+
+  --color-canvas-dark: #0D1113;
+  --color-surface-dark: #151B1E;
+  --color-surface-muted-dark: #1D2529;
+  --color-border-dark: #293338;
+  --color-ink-dark: #F1F3F2;
+  --color-muted-dark: #9BA6AB;
+
+  --color-beacon: #D9480F;
+  --color-beacon-hover: #B83A0B;
+  --color-trail-safe: #1B5E42;
+  --color-sos: #B91C1C;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .pb-safe {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

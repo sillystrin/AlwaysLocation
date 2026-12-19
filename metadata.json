@@ -1,0 +1,6 @@
+{
+  "name": "Lighthouse",
+  "description": "Offline 20-step breadcrumb backtracker and Morton-order emergency location tool for hiking and low-signal backcountry safety.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

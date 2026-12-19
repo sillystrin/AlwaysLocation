@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#D9480F"/>
+  <circle cx="256" cy="256" r="168" stroke="#FFFFFF" stroke-width="18" stroke-opacity="0.28"/>
+  <circle cx="256" cy="256" r="118" stroke="#FFFFFF" stroke-width="10" stroke-dasharray="14 14" stroke-opacity="0.55"/>
+  <!-- Northbound compass arrow -->
+  <path d="M256 84L318 272L256 236L194 272L256 84Z" fill="#FFFFFF"/>
+  <!-- Trailhead dot -->
+  <circle cx="256" cy="364" r="24" fill="#FFFFFF"/>
+  <path d="M256 268V326" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-dasharray="6 18"/>
+</svg>
